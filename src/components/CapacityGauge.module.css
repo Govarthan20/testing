@@ -1,0 +1,71 @@
+.gaugeContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    height: 100%;
+    justify-content: center;
+}
+
+.gaugeWrapper {
+    position: relative;
+    width: 200px;
+    height: 100px;
+    /* Semi-circle */
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.gaugeCircle {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.label {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+.value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1;
+}
+
+.subLabel {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    margin-top: 4px;
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 16px;
+    padding: 0 16px;
+}
+
+.detailItem {
+    text-align: center;
+}
+
+.detailValue {
+    display: block;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.detailLabel {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}

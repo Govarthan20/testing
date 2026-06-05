@@ -1,0 +1,218 @@
+.container {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    background: radial-gradient(circle at center, #1a1d2d 0%, #050510 100%);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    position: relative;
+    border: 1px solid var(--border-glass);
+}
+
+.overlay {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.legend {
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.status {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--accent-cyan);
+    margin-right: 8px;
+    background: rgba(0, 243, 255, 0.1);
+    padding: 2px 8px;
+    border-radius: 4px;
+    border: 1px solid rgba(0, 243, 255, 0.2);
+}
+
+.legendItem {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 2px;
+}
+
+/* Details Panel */
+.detailsPanel {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    width: 280px;
+    background: rgba(15, 18, 30, 0.95);
+    border: 1px solid var(--border-glass);
+    border-radius: 12px;
+    padding: 20px;
+    color: var(--text-primary);
+    z-index: 20;
+    pointer-events: auto;
+    backdrop-filter: blur(16px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    animation: slideIn 0.3s ease-out;
+}
+
+.detailsHeader {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--accent-cyan);
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border-glass);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.detailRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 0.85rem;
+    min-height: 28px;
+}
+
+.detailLabel {
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.detailValue {
+    font-weight: 600;
+    text-align: right;
+    color: white;
+}
+
+.inputField {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--border-glass);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 6px;
+    width: 140px;
+    text-align: right;
+    font-size: 0.85rem;
+    outline: none;
+    transition: all 0.2s;
+}
+
+.inputField:focus {
+    border-color: var(--accent-cyan);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.actionRow {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-glass);
+}
+
+.btn {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    cursor: pointer;
+    border: none;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btnPrimary {
+    background: var(--accent-cyan);
+    color: #050510;
+}
+
+.btnPrimary:hover {
+    background: #4dfaff;
+}
+
+.btnSecondary {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text-primary);
+}
+
+.btnSecondary:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.btnDanger {
+    background: rgba(255, 51, 102, 0.15);
+    color: var(--accent-red);
+    border: 1px solid rgba(255, 51, 102, 0.3);
+    margin-right: auto;
+}
+
+.btnDanger:hover {
+    background: rgba(255, 51, 102, 0.25);
+    color: white;
+}
+
+.btnIcon {
+    background: transparent;
+    border: 1px solid var(--border-glass);
+    color: var(--text-secondary);
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+.btnIcon:hover {
+    color: var(--accent-cyan);
+    border-color: var(--accent-cyan);
+}
+
+.lowStockWarning {
+    margin-top: 12px;
+    padding: 8px;
+    background: rgba(255, 51, 102, 0.15);
+    border: 1px solid rgba(255, 51, 102, 0.3);
+    border-radius: 6px;
+    color: var(--accent-red);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
